@@ -17,4 +17,4 @@
 **Links**
 - [Examples Repository](https://github.com/DKrasauskas/shockFLOW-examples)
 - [Main Repository](https://github.com/DKrasauskas/shockFLOW)
-- [PyPI][https://pypi.org/project/shockFLOW/]
+- [PyPI][https://pypi.org/project/shockFLOW]
