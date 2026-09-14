@@ -1,0 +1,19 @@
+**shockFLOW Wiki**
+
+[Home](Home)
+
+---
+
+**Getting Started**
+- [Getting Started](Getting-Started)
+
+**Simulation Setup**
+- [Settings File](Settings-File)
+- [Configuration File](Configuration-File)
+- [Boundary Files](Boundary-Files)
+
+---
+
+**Links**
+- [Examples Repository](https://github.com/DKrasauskas/shockFLOW-examples)
+- [Main Repository](https://github.com/DKrasauskas/shockFLOW)
