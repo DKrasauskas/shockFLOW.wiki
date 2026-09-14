@@ -2,7 +2,6 @@
 
 This wiki is a quick-start guide for setting up and running your own custom flow simulations with shockFLOW.
 
->  For worked examples, see the [shockFLOW-examples](https://github.com/DKrasauskas/shockFLOW-examples) repository.
 
 ## Getting Started
 
