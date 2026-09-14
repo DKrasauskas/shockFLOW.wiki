@@ -4,12 +4,12 @@ This page describes the typical workflow for running a custom flow example, from
  
 ## Steps
  
-1. **Create a settings file** — tells the solver which configuration to run. See [Settings File Reference](Settings-File-Reference).
+1. **Create a settings file** — tells the solver which configuration to run. See [Settings File](Settings-File).
 2. **Create a configuration file** — specifies the physics, flow type, freestream conditions, and output behavior:
    - When to export fields in HDF5 format
    - What fields to rasterize into MP4
    - How long to run the simulation
-   See [Configuration File Reference](Configuration-File-Reference).
+   See [Configuration File](Configuration-File).
 3. **(Optional) Create a boundary file** — defines the geometry the flow interacts with. This can be generated in Python (see example below) or supplied manually.
 4. **Set up and run the simulation in Python**, using the `shockFLOW` package.
 ## Example: Setting Up and Running a Simulation
