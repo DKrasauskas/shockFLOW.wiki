@@ -1,9 +1,19 @@
-Welcome to the shockFLOW wiki! This is a quick tutorial on getting started and running your custom flow simulations. For examples, see 
-https://github.com/DKrasauskas/shockFLOW-examples. 
-To run a custom simulation, you must follow the general framework:
+# Welcome to the shockFLOW Wiki
 
-set up solver settings file => set up simulation configuration file => generate binary boundary mask => call shockFLOW.solver.custom(settings, configuration) => results
+This wiki is a quick-start guide for setting up and running your own custom flow simulations with shockFLOW.
 
-Details on the boundary file mask can be found in [BoundaryFiles][Boundary-Files], configuration files in [ConfigurationFile][Configuration-File], and settings in [SettingsFile][Settings-File]
+>  For worked examples, see the [shockFLOW-examples](https://github.com/DKrasauskas/shockFLOW-examples) repository.
 
-Highly recommended before hand to check out the existing builtin tutorials https://github.com/DKrasauskas/shockFLOW-examples
+## Getting Started
+
+To run a custom simulation, follow the general workflow below:
+
+| Step | Description | Wiki Page |
+|------|-------------|-----------|
+| 1 | Configure solver settings | [Settings File](Settings-File) |
+| 2 | Configure the simulation | [Configuration File](Configuration-File) |
+| 3 | Generate the boundary mask | [Boundary Files](Boundary-Files) |
+
+## Before You Start
+
+We highly recommend working through the built-in tutorials in the [shockFLOW-examples](https://github.com/DKrasauskas/shockFLOW-examples) repository before setting up your own simulation — they walk through each of the steps above with working code.
