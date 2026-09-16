@@ -6,6 +6,7 @@
 
 **Getting Started**
 - [Getting Started](Getting-Started)
+- [The Model](The-Model)
 
 **Simulation Setup**
 - [Settings File](Settings-File)
