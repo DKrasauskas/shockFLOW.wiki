@@ -66,5 +66,20 @@ Each exported `.hdf5` file contains a set of global attributes describing the si
 | `vy`                | `v_ref`                                          | Y-velocity, scaled by reference velocity         |
 | `temperature`       | `T0 / 0.697954`                                  | Reference temperature, non-dimensionalized       |
 
+## Exporting as VTK
+The solver's second export mode is VTK (Visualization Toolkit). To export in this mode, you simply need to add a vtk flag to your event:
 
+```yaml
+events:
+  store_1:
+    time: 200
+    vtk : true
+  EXT:
+    time: 300
+capture_events:
+  EXT:
+    time: 300
+```
 
+This will then export in a similar fashion to HDF5, but in VTK format ready to be used in, for example, ParaView. 
+Note that this file format will use more storage space, and, generally, will be a bit slower. 
