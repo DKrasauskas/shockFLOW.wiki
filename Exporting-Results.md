@@ -83,3 +83,16 @@ capture_events:
 
 This will then export in a similar fashion to HDF5, but in VTK format ready to be used in, for example, ParaView. 
 Note that this file format will use more storage space, and, generally, will be a bit slower. 
+In the VTK format, however, attributes are not stored. Instead, raw fields are exported (in SI units):
+
+#### Fields
+
+| Field               | Units                  | Reference State                  |
+|---------------------|-------------------------|--------------------------------------|
+| `density_gradient`  | kg/m⁴  |       rho0|
+| `density`           | kg/m³                    | `rho0 / dx`        |
+| `vx`                | m/s                      | `v_ref`           |
+| `vy`                | m/s                      | `v_ref`           |
+| `temperature`       | K  |  `T0` |
+
+Where v_ref is the reference sound speed derived from freestream conditions. 
