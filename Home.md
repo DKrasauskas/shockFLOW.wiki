@@ -12,6 +12,7 @@ To run a custom simulation, follow the general workflow below:
 | 1 | Configure solver settings | [Settings File](Settings-File) |
 | 2 | Configure the simulation | [Configuration File](Configuration-File) |
 | 3 | Generate the boundary mask | [Boundary Files](Boundary-Files) |
+| 4 | Exporting Results |  [Boundary Files](Boundary-Files) |
 
 ## Before You Start
 
