@@ -16,6 +16,9 @@
 - [Visual](Visual)
 - [Exporting Fields](Exporting-Fields)
 
+**Logging & Troubleshooting**
+- [Logging](Logging)
+- [Exporting Fields](Exporting-Fields)
 ---
 
 **Links**
