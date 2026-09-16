@@ -11,6 +11,10 @@ New to shockFLOW? Start here:
 | [Getting Started](Getting-Started) | Installation and basic setup |
 | [The Model](The-Model) | Overview of the underlying flow model |
 
+Want to contribute? Contact me / file an issue:
+
+dkrasauskas@tudelft.nl 
+
 ## Running a Simulation
 
 To run a custom simulation, follow the general workflow below:
