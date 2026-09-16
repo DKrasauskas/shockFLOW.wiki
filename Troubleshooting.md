@@ -1,3 +1,7 @@
+# General
+
+If you encounter any issues, file an issue. If possible, attach relevant logs / error messages. 
+
 ## Stability
 
 For the current implementation, the maximum allowable temperature range is:
