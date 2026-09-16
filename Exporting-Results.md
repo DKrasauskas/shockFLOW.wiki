@@ -57,16 +57,14 @@ Each exported `.hdf5` file contains a set of global attributes describing the si
 
 #### Fields
 
-Each field is written with a **stride** (its offset/slot in the underlying data buffer) and a **scale factor** applied to the raw simulation value before writing.
+| Field               | Scale Factor                                   | Notes                                           |
+|---------------------|-------------------------------------------------|--------------------------------------------------|
+| `pressure`          | `1.0 `                                           | Non-dimensionalized pressure                     |
+| `density_gradient`  | `1.0`                                            | Raw density gradient, unscaled                   |
+| `density`           | `4.0 × ρ0` (reference density)                   | Scaled by 4× the reference density               |
+| `vx`                | `v_ref`                                          | X-velocity, scaled by reference velocity         |
+| `vy`                | `v_ref`                                          | Y-velocity, scaled by reference velocity         |
+| `temperature`       | `T0 / 0.697954`                                  | Reference temperature, non-dimensionalized       |
 
-| Field               | Stride (× buffer stride) | Scale Factor                                   | Notes                                           |
-|---------------------|:-------------------------:|-------------------------------------------------|--------------------------------------------------|
-| `pressure`          | 0                          | `1.0 / 0.697954`                                 | Non-dimensionalized pressure                     |
-| `density_gradient`  | 1                          | `1.0`                                            | Raw density gradient, unscaled                   |
-| `density`           | 2                          | `4.0 × ρ0` (reference density)                   | Scaled by 4× the reference density               |
-| `vx`                | 3                          | `v_ref`                                          | X-velocity, scaled by reference velocity         |
-| `vy`                | 4                          | `v_ref`                                          | Y-velocity, scaled by reference velocity         |
-| `temperature`       | 5                          | `T0 / 0.697954`                                  | Reference temperature, non-dimensionalized       |
 
-> The `0.697954` factor appearing in both `pressure` and `temperature` looks like a shared non-dimensionalization constant — worth documenting elsewhere if it's a fixed physical constant (e.g. tied to γ or a reference Mach number) so future readers don't treat it as a magic number.
 
