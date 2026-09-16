@@ -2,6 +2,20 @@
 
 This is the primary log for the solver -> here, you can see success / failure of the solver in its tasks. This is the go-to log to check when something does not work. 
 
+```yaml
+<...>
+[2026-09-16 11:44:22.756] [rl] [info] Initializing Headless Texture.....
+[2026-09-16 11:44:22.756] [rl] [info] Success
+[2026-09-16 11:44:22.756] [rl] [info] Running headless context 
+[2026-09-16 11:44:22.756] [rl] [info] Dispatching Solver2D (FP32)
+[2026-09-16 11:44:22.756] [rl] [info] Checking Available CUDA CUBIN PTX / SASS versions
+[2026-09-16 11:44:22.790] [rl] [info] CUBIN versions: PTX 120 | binary 120
+[2026-09-16 11:44:22.790] [rl] [info] Transferring Constants to Device
+<...>
+```
+
+> **Note:** Sometimes, before the solver launches, you may experience a rather large delay. This is most often the case when CUBIN versions of PTX / binary differ. See more in troubleshooting.
+
 ## casefile.log
 This log shows the Physical parameters (reference state loaded / computed). Typically, this looks something like:
 ```yaml
