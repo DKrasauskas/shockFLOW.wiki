@@ -57,14 +57,14 @@ Each exported `.hdf5` file contains a set of global attributes describing the si
 
 #### Fields
 
-| Field               | Scale Factor                                   | Notes                                           |
-|---------------------|-------------------------------------------------|--------------------------------------------------|
-| `pressure`          | `1.0 `                                           | Non-dimensionalized pressure                     |
-| `density_gradient`  | `1.0`                                            | Raw density gradient, unscaled                   |
-| `density`           | `4.0 × ρ0` (reference density)                   | Scaled by 4× the reference density               |
-| `vx`                | `v_ref`                                          | X-velocity, scaled by reference velocity         |
-| `vy`                | `v_ref`                                          | Y-velocity, scaled by reference velocity         |
-| `temperature`       | `T0 / 0.697954`                                  | Reference temperature, non-dimensionalized       |
+| Field               | Units                  | Reference State                  |
+|---------------------|-------------------------|--------------------------------------|
+| `density_gradient`  | kg/m⁴  |       |rho0
+| `density`           | kg/m³                   | Normalized against `rho0` (×4)       |
+| `vx`                | m/s                      | Normalized against `v_ref`           |
+| `vy`                | m/s                      | Normalized against `v_ref`           |
+| `temperature`       | K  |  `T0` |
+
 
 ## Exporting as VTK
 The solver's second export mode is VTK (Visualization Toolkit). To export in this mode, you simply need to add a vtk flag to your event:
