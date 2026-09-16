@@ -290,9 +290,10 @@ A list of fields to rasterize into video files using ffmpeg. Each entry (`field1
 | `min` | Minimum value for the color scale |
 | `max` | Maximum value for the color scale |
 | `autoset` | If `true`, automatically determines `min`/`max` instead of using the specified values |
-| `output` | Output filename for the rendered video |
- 
+| `output` | Output filename for the rendered video | 
 ```yaml
+
+> **Note:** Sometimes, before the solver launches, you may experience a rather large delay. This is most often the case when CUBIN versions of PTX / binary differ. See more in troubleshooting. 
 fields_to_rasterize:
   field1:
     id: 0
